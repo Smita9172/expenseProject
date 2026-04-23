@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body class="bg-gray-100 flex justify-center items-center min-h-screen">
+  <div class="bg-white p-6 rounded-xl shadow-lg w-96">
+    <h1 class="text-2xl font-bold text-center mb-4"> Expense Tracker </h1>
+    <div class="text-center mb-4">
+      <h1 class="text-lg"> Balance </h1>
+      <p id="balance" class="text-2xl font-bold">
+        ₹0
+      </p>
+    </div>
+    <div class="flex justify-between mb-4">
+      <div class="text-green-600">
+        <p>Income</p>
+        <p id="income">₹0</p>
+      </div>
+      <div class="text-red-600">
+        <p>Expense</p>
+        <p id="expense">₹0</p>
+      </div>
+    </div>
+    <input type="text" name="" id="text" placeholder="Enter description" class="border p-2 w-full rounded">
+    <input type="number"  id="amount" placeholder="Enter amount (+income,-expense)" class="border p-2 w-full rounded">
+    <button onclick="addTransaction()" class="bg-blue-500 text-white w-full py-2 rounded mb-4"> Add Transaction</button>
+    <ul id="list" class="space-y-2"></ul>
+  </div>
+  
+  <script src="expense.js"></script>
+</body>
+</html>
